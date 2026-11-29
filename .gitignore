@@ -1,0 +1,26 @@
+# Node.js & Frontend builds
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Python virtual environment & cache
+backend-ml/venv/
+backend-ml/__pycache__/
+*.pyc
+*.pyo
+
+# Environment secrets & local configs
+.env
+.env.local
+backend-node/.env
+frontend/.env
+
+# Benchmark raw outputs (optional: remove these lines if you want to commit test data)
+backend-ml/benchmark_frames.csv
+backend-ml/benchmark_summary.txt
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
