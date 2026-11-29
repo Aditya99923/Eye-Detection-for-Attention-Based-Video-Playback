@@ -1,3 +1,7 @@
+<img width="1440" height="842" alt="Screenshot 2026-11-29 153109" src="https://github.com/user-attachments/assets/824b052d-a7f6-4fd3-8f8d-3f678c57e7ff" />
+<img width="1440" height="848" alt="Screenshot 2026-11-29 153035" src="https://github.com/user-attachments/assets/d18fd941-4fa4-4979-afa9-7ffff5c7488a" />
+<img width="1436" height="848" alt="Screenshot 2026-11-29 152953" src="https://github.com/user-attachments/assets/4c0e7bf6-d0bc-4e86-8b44-851cbe08e62b" />
+<img width="1440" height="854" alt="Screenshot 2026-11-29 152855" src="https://github.com/user-attachments/assets/6f42f25c-349b-4a48-8a33-ff64215c5e20" />
 # Eye Detection for Attention-Based Video Playback
 
 A real-time, offline-capable, full-stack video proctoring system that monitors viewer attentiveness via webcam and automatically pauses or resumes lecture playback based on eye closure, 3D head pose, and face presence.
